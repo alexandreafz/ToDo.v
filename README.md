@@ -178,6 +178,7 @@ If ToDo.v helped you, consider buying me a coffee:
 ### Author and license
 
 Made by **Alexandre Ferreira** — <https://github.com/alexandreafz/alexandreafz>.
+Project page: <https://github.com/alexandreafz/ToDo.v>.
 Released under the [MIT License](LICENSE). Each app shows its version, license and these links:
 in the help window (desktop: Ctrl+H; terminal: `?`) and in *Menu ⋮ › About* on Android.
 
@@ -357,6 +358,7 @@ Se o ToDo.v te ajudou, considere me pagar um café:
 ### Autor e licença
 
 Feito por **Alexandre Ferreira** — <https://github.com/alexandreafz/alexandreafz>.
+Página do projeto: <https://github.com/alexandreafz/ToDo.v>.
 Distribuído sob a [Licença MIT](LICENSE). Cada app mostra a versão, a licença e esses links:
 na janela de ajuda (desktop: Ctrl+H; terminal: `?`) e em *Menu ⋮ › Sobre* no Android.
 
