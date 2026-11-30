@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Go
+tui/todov
+dist/
+
+# Android
+*.iml
+.gradle/
+.idea/
+.kotlin/
+local.properties
+android/build/
+android/app/build/
+.externalNativeBuild
+.cxx
+captures/
+
+# Dados pessoais / personal data (nunca vão para o GitHub / never go to GitHub)
+ToDo.n.md
+!exemplo/ToDo.n.md
+Timelinep.md
+Timelinec.md
+.backup/

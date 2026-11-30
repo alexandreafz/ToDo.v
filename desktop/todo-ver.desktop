@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=ToDo.v
+Comment=todo.txt task manager (list, calendar, timeline)
+Comment[pt_BR]=Gerenciador de tarefas todo.txt (lista, calendário, timeline)
+Exec=todo-ver
+Icon=todo-ver
+Terminal=false
+Categories=Office;ProjectManagement;Utility;
+Keywords=todo;tasks;tarefas;obsidian;
