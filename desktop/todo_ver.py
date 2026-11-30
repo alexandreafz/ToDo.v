@@ -19,7 +19,11 @@ from PySide6.QtCore import (
 )
 
 
-VERSAO = "1.0.0"
+VERSAO = "1.1.0"
+
+AUTHOR_URL = "https://github.com/alexandreafz/alexandreafz"
+REPO_URL = "https://github.com/alexandreafz/ToDo.v"
+LICENSE_URL = "https://github.com/alexandreafz/ToDo.v/blob/main/LICENSE"
 
 
 # ---------- Idioma / Language ----------
@@ -73,6 +77,9 @@ EN = {
     "Ctrl+J: Concluídas": "Ctrl+J: Completed",
     "Ctrl+H: Ajuda": "Ctrl+H: Help",
     "Versão:": "Version:",
+    "Sobre": "About",
+    "Licença:": "License:",
+    "Código-fonte:": "Source code:",
     "# Timeline de Tarefas Pendentes": "# Pending Tasks Timeline",
     "*Apenas tarefas não concluídas*": "*Only tasks not yet completed*",
     "# Timeline de Tarefas": "# Task Timeline",
@@ -1830,8 +1837,19 @@ class KomodoViewer(QMainWindow):
             f"{tr('Ctrl+R: Recarregar')}<br>"
             f"{tr('Ctrl+J: Concluídas')}<br>"
             f"{tr('Ctrl+H: Ajuda')}<br><br>"
-            f"{tr('Versão:')} {VERSAO}<br>"
+            f"<b>{tr('Sobre')}</b><br><br>"
+            f"ToDo.v {VERSAO}<br>"
+            f"© 2026 Alexandre Ferreira<br>"
+            f"{tr('Licença:')} <a href='{LICENSE_URL}'>MIT</a><br>"
+            f"GitHub: <a href='{AUTHOR_URL}'>github.com/alexandreafz/alexandreafz</a><br>"
+            f"{tr('Código-fonte:')} <a href='{REPO_URL}'>github.com/alexandreafz/ToDo.v</a>"
         )
+
+        # Links clicáveis (abrem no navegador)
+        msg.setTextFormat(Qt.RichText)
+        msg.setTextInteractionFlags(Qt.TextBrowserInteraction)
+        for label in msg.findChildren(QLabel):
+            label.setOpenExternalLinks(True)
 
         msg.exec()
 

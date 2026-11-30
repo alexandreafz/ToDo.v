@@ -52,6 +52,7 @@ import com.alexandre.todov.ui.screens.CalendarScreen
 import com.alexandre.todov.ui.screens.DeleteConfirmDialog
 import com.alexandre.todov.ui.screens.EditTaskDialog
 import com.alexandre.todov.ui.screens.HelpDialog
+import com.alexandre.todov.ui.screens.AboutDialog
 import com.alexandre.todov.ui.screens.SetupScreen
 import com.alexandre.todov.ui.screens.TimelineScreen
 import com.alexandre.todov.ui.theme.ColorDialogBg
@@ -96,6 +97,7 @@ fun TodoApp(viewModel: TodoViewModel) {
     var showCalendar by remember { mutableStateOf(false) }
     var showTimeline by remember { mutableStateOf(false) }
     var showHelp by remember { mutableStateOf(false) }
+    var showAbout by remember { mutableStateOf(false) }
     var menuExpanded by remember { mutableStateOf(false) }
     var editingTask by remember { mutableStateOf<Task?>(null) }
     var deletingLine by remember { mutableStateOf<String?>(null) }
@@ -183,6 +185,10 @@ fun TodoApp(viewModel: TodoViewModel) {
                             text = { Text(tr("Ajuda")) },
                             onClick = { showHelp = true; menuExpanded = false }
                         )
+                        DropdownMenuItem(
+                            text = { Text(tr("Sobre")) },
+                            onClick = { showAbout = true; menuExpanded = false }
+                        )
                     }
                 }
             )
@@ -269,6 +275,10 @@ fun TodoApp(viewModel: TodoViewModel) {
 
     if (showTimeline) {
         TimelineScreen(allTasks = allTasks, onDismiss = { showTimeline = false })
+    }
+
+    if (showAbout) {
+        AboutDialog(onDismiss = { showAbout = false })
     }
 
     if (showHelp) {

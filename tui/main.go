@@ -9,7 +9,7 @@ import (
 	tea "github.com/charmbracelet/bubbletea"
 )
 
-const versao = "1.1.0"
+const versao = "1.2.0"
 
 // defaultFile: $TODOV_FILE ou ~/ToDo.n/ToDo.n.md
 func defaultFile() string {

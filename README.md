@@ -140,19 +140,19 @@ x 2026-11-28 (A) 2026-11-20 Renew passport @errands due:2026-11-27
 | Ctrl+K | `c` | Calendar |
 | Ctrl+L | `t` | Timeline |
 | Ctrl+R | `r` | Reload file |
-| Ctrl+H | `?` | Help |
+| Ctrl+H | `?` | Help, version, license and links |
 | close window | `q` | Quit (writes the Timelines) |
 
 ### 📸 Screenshots
 
 *All screenshots use made-up tasks.*
 
-**Desktop** — list, new task, filter, calendar and timeline
+**Desktop** — list, new task, filter, calendar, timeline and help
 
 | | | |
 |---|---|---|
 | ![](docs/screenshots/en/desktop-list.png) | ![](docs/screenshots/en/desktop-new-task.png) | ![](docs/screenshots/en/desktop-filter.png) |
-| ![](docs/screenshots/en/desktop-calendar.png) | ![](docs/screenshots/en/desktop-timeline.png) | |
+| ![](docs/screenshots/en/desktop-calendar.png) | ![](docs/screenshots/en/desktop-timeline.png) | ![](docs/screenshots/en/desktop-help.png) |
 
 **Terminal** — list, calendar, timeline and help
 
@@ -161,12 +161,13 @@ x 2026-11-28 (A) 2026-11-20 Renew passport @errands due:2026-11-27
 | ![](docs/screenshots/en/tui-list.png) | ![](docs/screenshots/en/tui-calendar.png) |
 | ![](docs/screenshots/en/tui-timeline.png) | ![](docs/screenshots/en/tui-help.png) |
 
-**Android** — list, new task, calendar, timeline, menu and help
+**Android** — list, new task, calendar, timeline, menu, help (by topic) and About
 
 | | | |
 |---|---|---|
 | ![](docs/screenshots/en/android-list.png) | ![](docs/screenshots/en/android-new-task.png) | ![](docs/screenshots/en/android-calendar.png) |
 | ![](docs/screenshots/en/android-timeline.png) | ![](docs/screenshots/en/android-menu.png) | ![](docs/screenshots/en/android-help.png) |
+| ![](docs/screenshots/en/android-help-2.png) | ![](docs/screenshots/en/android-about.png) | |
 
 ### ☕ Support the project
 
@@ -176,8 +177,9 @@ If ToDo.v helped you, consider buying me a coffee:
 
 ### Author and license
 
-Made by **Alexandre Ferreira** — <https://github.com/alexandreafz>.
-Released under the [MIT License](LICENSE).
+Made by **Alexandre Ferreira** — <https://github.com/alexandreafz/alexandreafz>.
+Released under the [MIT License](LICENSE). Each app shows its version, license and these links:
+in the help window (desktop: Ctrl+H; terminal: `?`) and in *Menu ⋮ › About* on Android.
 
 *ToDo.v is an independent project, not affiliated with or endorsed by Obsidian, Dropbox, Dropsync,
 Google or todo.txt. All product names mentioned belong to their owners.*
@@ -317,19 +319,19 @@ x 2026-11-28 (A) 2026-11-20 Renovar passaporte @rua due:2026-11-27
 | Ctrl+K | `c` | Calendário |
 | Ctrl+L | `t` | Timeline |
 | Ctrl+R | `r` | Recarregar o arquivo |
-| Ctrl+H | `?` | Ajuda |
+| Ctrl+H | `?` | Ajuda, versão, licença e links |
 | fechar a janela | `q` | Sair (grava as Timelines) |
 
 ### 📸 Capturas de tela
 
 *Todas as capturas usam tarefas fictícias.*
 
-**Desktop** — lista, nova tarefa, filtro, calendário e timeline
+**Desktop** — lista, nova tarefa, filtro, calendário, timeline e ajuda
 
 | | | |
 |---|---|---|
 | ![](docs/screenshots/pt/desktop-lista.png) | ![](docs/screenshots/pt/desktop-nova-tarefa.png) | ![](docs/screenshots/pt/desktop-filtro.png) |
-| ![](docs/screenshots/pt/desktop-calendario.png) | ![](docs/screenshots/pt/desktop-timeline.png) | |
+| ![](docs/screenshots/pt/desktop-calendario.png) | ![](docs/screenshots/pt/desktop-timeline.png) | ![](docs/screenshots/pt/desktop-ajuda.png) |
 
 **Terminal** — lista, calendário, timeline e ajuda
 
@@ -338,12 +340,13 @@ x 2026-11-28 (A) 2026-11-20 Renovar passaporte @rua due:2026-11-27
 | ![](docs/screenshots/pt/tui-lista.png) | ![](docs/screenshots/pt/tui-calendario.png) |
 | ![](docs/screenshots/pt/tui-timeline.png) | ![](docs/screenshots/pt/tui-ajuda.png) |
 
-**Android** — lista, nova tarefa, calendário, timeline, menu e ajuda
+**Android** — lista, nova tarefa, calendário, timeline, menu, ajuda (por tópicos) e Sobre
 
 | | | |
 |---|---|---|
 | ![](docs/screenshots/pt/android-lista.png) | ![](docs/screenshots/pt/android-nova-tarefa.png) | ![](docs/screenshots/pt/android-calendario.png) |
 | ![](docs/screenshots/pt/android-timeline.png) | ![](docs/screenshots/pt/android-menu.png) | ![](docs/screenshots/pt/android-ajuda.png) |
+| ![](docs/screenshots/pt/android-ajuda-2.png) | ![](docs/screenshots/pt/android-sobre.png) | |
 
 ### ☕ Apoie o projeto
 
@@ -353,8 +356,9 @@ Se o ToDo.v te ajudou, considere me pagar um café:
 
 ### Autor e licença
 
-Feito por **Alexandre Ferreira** — <https://github.com/alexandreafz>.
-Distribuído sob a [Licença MIT](LICENSE).
+Feito por **Alexandre Ferreira** — <https://github.com/alexandreafz/alexandreafz>.
+Distribuído sob a [Licença MIT](LICENSE). Cada app mostra a versão, a licença e esses links:
+na janela de ajuda (desktop: Ctrl+H; terminal: `?`) e em *Menu ⋮ › Sobre* no Android.
 
 *O ToDo.v é um projeto independente, sem vínculo com o Obsidian, o Dropbox, o Dropsync, o Google ou o
 todo.txt nem endossado por eles. Os nomes de produtos citados pertencem aos seus donos.*

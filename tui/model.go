@@ -745,6 +745,11 @@ func helpBox() string {
 	return sModal.Render(lipgloss.JoinVertical(lipgloss.Left,
 		sTitle.Render(tr("✔ ToDo.v · Atalhos")), "",
 		strings.Join(lines, "\n"), "",
-		sMuted.Render(tr("Versão ")+versao+tr("  ·  qualquer tecla fecha")),
+		sTitle.Render(tr("✔ ToDo.v · Sobre")), "",
+		sText.Render(tr("Versão ")+versao+"  ·  © 2026 Alexandre Ferreira"),
+		sText.Render(tr("Licença: MIT")),
+		sKey.Render("https://github.com/alexandreafz/alexandreafz"),
+		sMuted.Render(tr("Código-fonte: ")+"https://github.com/alexandreafz/ToDo.v"), "",
+		sMuted.Render(tr("qualquer tecla fecha")),
 	))
 }

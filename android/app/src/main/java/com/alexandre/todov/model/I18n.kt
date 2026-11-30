@@ -81,6 +81,15 @@ private val EN = mapOf(
     "Escolha a pasta onde suas tarefas serão guardadas (ex.: a pasta sincronizada pelo Dropbox/Syncthing). O app vai criar/ler o arquivo ToDo.n.md, a pasta .backup e os arquivos Timelinep.md e Timelinec.md dentro dela, do mesmo jeito que o app de desktop." to
         "Choose the folder where your tasks will be kept (e.g. the folder synced by Dropbox/Syncthing). The app will create/read the ToDo.n.md file, the .backup folder and the Timelinep.md and Timelinec.md files inside it, just like the desktop app.",
     "Selecionar pasta" to "Select folder",
+    // Sobre / About
+    "Sobre" to "About",
+    "Gerenciador de tarefas em texto puro (todo.txt) para Android, desktop Linux e terminal, feito para morar dentro do cofre do Obsidian." to
+        "Plain-text task manager (todo.txt) for Android, Linux desktop and terminal, made to live inside your Obsidian vault.",
+    "Versão %s" to "Version %s",
+    "Distribuído sob a Licença MIT." to "Released under the MIT License.",
+    "Autor" to "Author",
+    "Código-fonte" to "Source code",
+    "Licença" to "License",
     // Timelines .md
     "# Timeline de Tarefas Pendentes \n\n*Apenas tarefas não concluídas*\n\n" to
         "# Pending Tasks Timeline \n\n*Only tasks not yet completed*\n\n",
@@ -89,44 +98,3 @@ private val EN = mapOf(
     "Sem data" to "No date",
     "vencimento:" to "due:",
 )
-
-/** Texto da ajuda / Help text */
-fun helpText(version: String): String = if (isPortuguese) {
-    "Toque + : Nova tarefa\n" +
-        "Toque duplo (ou lápis) numa tarefa: Editar\n" +
-        "Ícone de calendário: inserir vencimento de hoje\n" +
-        "Lupa: Buscar / filtrar\n" +
-        "Ícone de calendário (barra superior): Calendário\n" +
-        "Ícone de linha do tempo: Timeline\n" +
-        "Menu ⋮ > Recarregar: recarrega do arquivo\n" +
-        "Menu ⋮ > Mostrar concluídas: alterna tarefas concluídas\n" +
-        "Menu ⋮ > Trocar pasta: escolhe outra pasta de dados\n" +
-        "Menu ⋮ > Sincronizar com Google Agenda: tarefas pendentes com due: viram " +
-        "eventos na agenda \"ToDo.v\" (until: define a data final); concluir ou " +
-        "apagar a tarefa remove o evento; eventos de hoje em diante com #todo ou +todo no " +
-        "título ou descrição, na agenda principal da conta, viram tarefas +cal (uma única " +
-        "vez; recorrentes só a 1ª ocorrência, com +recorrente; outros +projetos do título " +
-        "vão para depois do due:). Tarefas +cal não " +
-        "são enviadas à agenda\n" +
-        "Filtro: use \"!termo\" para ocultar linhas que contenham \"termo\"\n\n" +
-        "Versão: $version"
-} else {
-    "Tap + : New task\n" +
-        "Double tap (or pencil) on a task: Edit\n" +
-        "Calendar icon: insert today as due date\n" +
-        "Magnifier: Search / filter\n" +
-        "Calendar icon (top bar): Calendar\n" +
-        "Timeline icon: Timeline\n" +
-        "Menu ⋮ > Reload: reloads from the file\n" +
-        "Menu ⋮ > Show completed: toggles completed tasks\n" +
-        "Menu ⋮ > Change folder: picks another data folder\n" +
-        "Menu ⋮ > Sync with Google Calendar: pending tasks with due: become " +
-        "events in the \"ToDo.v\" calendar (until: sets the end date); completing or " +
-        "deleting the task removes the event; events from today on with #todo or +todo in the " +
-        "title or description, in the account's main calendar, become +cal tasks (only " +
-        "once; recurring ones only the 1st occurrence, with +recorrente; other +projects in the title " +
-        "go after due:). +cal tasks are not " +
-        "sent to the calendar\n" +
-        "Filter: use \"!term\" to hide lines that contain \"term\"\n\n" +
-        "Version: $version"
-}

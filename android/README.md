@@ -23,7 +23,12 @@ with Dropbox; Syncthing or FolderSync also work.
 - events from today on with `#todo` or `+todo` in the title or description, in the account's main
   calendar, are imported once as `+cal` tasks.
 
+**Help and About**: *Menu ⋮ › Help* explains everything by topic; *Menu ⋮ › About* shows the
+version, the MIT license and links to the author's page and the source code.
+
 **Language**: phone language, or *Settings › System › Languages › App languages › ToDo.v*.
+
+<img src="../docs/screenshots/en/android-help.png" width="240" alt="Help"> <img src="../docs/screenshots/en/android-about.png" width="240" alt="About">
 
 ## Português
 
@@ -45,4 +50,9 @@ Syncthing ou FolderSync também servem.
 - eventos de hoje em diante com `#todo` ou `+todo` no título ou na descrição, na agenda principal
   da conta, são importados uma única vez como tarefas `+cal`.
 
+**Ajuda e Sobre**: *Menu ⋮ › Ajuda* explica tudo por tópicos; *Menu ⋮ › Sobre* mostra a versão,
+a licença MIT e os links para a página do autor e o código-fonte.
+
 **Idioma**: o do celular, ou *Configurações › Sistema › Idiomas › Idiomas dos apps › ToDo.v*.
+
+<img src="../docs/screenshots/pt/android-ajuda.png" width="240" alt="Ajuda"> <img src="../docs/screenshots/pt/android-sobre.png" width="240" alt="Sobre">

@@ -151,5 +151,8 @@ var en = map[string]string{
 	"Sair (gera Timelines .md)":                 "Quit (writes Timelines .md)",
 	"✔ ToDo.v · Atalhos":                        "✔ ToDo.v · Shortcuts",
 	"Versão ":                                   "Version ",
-	"  ·  qualquer tecla fecha":                 "  ·  any key closes",
+	"qualquer tecla fecha":                      "any key closes",
+	"✔ ToDo.v · Sobre":                          "✔ ToDo.v · About",
+	"Licença: MIT":                              "License: MIT",
+	"Código-fonte: ":                            "Source code: ",
 }
